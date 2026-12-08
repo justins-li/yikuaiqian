@@ -1,0 +1,13 @@
+Photo credits (Wikimedia Commons). Replace a file with your own photo and remove its credit in src/config/stops.ts.
+
+stop-1.jpg  Sanders Theater, Memorial Hall, Harvard — Bestbudbrian — CC BY-SA 4.0
+            https://commons.wikimedia.org/wiki/File:Sanders_Theater,_Memorial_Hall,_Harvard.jpg
+stop-2.jpg  Harvard i-lab, Batten Hall — Kenneth C. Zirkel — CC BY-SA 4.0
+            https://commons.wikimedia.org/wiki/File:Harvard_i-lab,_Batten_Hall_-_Harvard_Innovation_Labs.jpg
+stop-3.jpg  Intersection of John F. Kennedy Street and Mount Auburn Street — Chris Rycroft — CC BY 2.0
+            https://commons.wikimedia.org/wiki/File:Intersection_of_John_F._Kennedy_Street_and_Mount_Auburn_Street.jpg
+stop-3b.jpg Inside a Capital One Café — added by the students (second photo in the 存 rotation; source not recorded)
+stop-4.jpg  Boston Chinatown Paifang — Ingfbruno — CC BY-SA 3.0
+            https://commons.wikimedia.org/wiki/File:Boston_Chinatown_Paifang.jpg
+stop-5.jpg  Newbury Street / Berkeley Street, Boston (2014) — Gunnar Klack — CC BY-SA 4.0
+            https://commons.wikimedia.org/wiki/File:2014-04-10-Newbury-Street-Ecke-Berkeley-Street-Boston.jpg
